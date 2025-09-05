@@ -1,0 +1,3 @@
+git add .gitignore
+git commit -m "Agrego .gitignore para excluir node_modules y .env"
+git push origin main
